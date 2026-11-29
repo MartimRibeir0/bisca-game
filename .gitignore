@@ -1,0 +1,24 @@
+# Dependências
+node_modules/
+vendor/
+
+# Segredos / ambiente local
+code/api/.env
+*.sqlite
+.devdbrc
+
+# Laravel
+code/api/storage/*.key
+code/api/storage/logs/*
+code/api/storage/framework/cache/*
+code/api/storage/framework/sessions/*
+code/api/storage/framework/views/*
+code/api/bootstrap/cache/*.php
+code/api/public/storage
+code/api/public/hot
+
+# Build
+dist/
+.eslintcache
+*.log
+.DS_Store
